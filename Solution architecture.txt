@@ -1,0 +1,44 @@
+PharmacyManagementSystem.sln
+└── PharmacyManagementSystem/                  (Console App / .NET 8+)
+    │
+    ├── Domain/                                (الكيانات الأساسية والبيزنس لوجيك)
+    │   ├── Items/
+    │   │   ├── Item.cs
+    │   │   ├── Medicine.cs
+    │   │   ├── Supplies.cs
+    │   │   └── Makeup.cs
+    │   │
+    │   ├── Security/
+    │   │   ├── Permission.cs                  (Enum)
+    │   │   ├── Role.cs
+    │   │   ├── AdminRole.cs
+    │   │   ├── PharmacistRole.cs
+    │   │   └── User.cs
+    │   │
+    │   ├── Inventory/
+    │   │   ├── Batch.cs
+    │   │   ├── InventoryItem.cs
+    │   │   └── Inventory.cs
+    │   │
+    │   ├── Sales/
+    │   │   ├── InvoiceItem.cs
+    │   │   ├── SaleInvoice.cs
+    │   │   └── ReturnInvoice.cs
+    │   │
+    │   └── Branch/
+    │       └── Pharmacy.cs
+    │
+    ├── Interfaces/                            (العقود المجردة - Abstractions)
+    │   └── IDatabaseWrapper.cs
+    │
+    ├── Services/                              (طبقة الإدارة المركزية والـ Facade)
+    │   ├── HRManager.cs
+    │   ├── CatalogManager.cs
+    │   ├── BranchManager.cs
+    │   ├── AuthService.cs
+    │   └── PharmacyChainSystem.cs             (Facade)
+    │
+    ├── Infrastructure/                        (التنفيذ الفعلي للتخزين والداتا بيز)
+    │   └── JsonDatabaseWrapper.cs             (أو SqlDatabaseWrapper لاحقاً)
+    │
+    └── Program.cs                             (نقطة البداية وتشغيل السيستم)

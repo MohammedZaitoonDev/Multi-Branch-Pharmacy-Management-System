@@ -1,0 +1,4 @@
+D:\Study\StandAloneProjects\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\net10.0\PharmacyManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\Study\StandAloneProjects\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\net10.0\PharmacyManagementSystem.AssemblyInfoInputs.cache
+D:\Study\StandAloneProjects\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\net10.0\PharmacyManagementSystem.AssemblyInfo.cs
+D:\Study\StandAloneProjects\PharmacyManagementSystem\PharmacyManagementSystem\obj\Debug\net10.0\PharmacyManagementSystem.csproj.CoreCompileInputs.cache
