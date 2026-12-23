@@ -86,7 +86,7 @@ git clone https://github.com/MohammedZaitoonDev/Multi-Branch-Pharmacy-Management
 cd Multi-Branch-Pharmacy-Management-System
 dotnet build
 dotnet run --project PharmacyManagementSystem
-
+```
 
 ---
 
