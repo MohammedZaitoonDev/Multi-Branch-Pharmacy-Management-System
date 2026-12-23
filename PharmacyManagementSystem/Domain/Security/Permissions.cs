@@ -3,7 +3,7 @@
     [Flags]
     public enum Permissions
     {
-        None = 1 << 0,
+        None = 0,
         PerformSale = 1 << 1,
         PerformReturn = 1 << 2,
         ManageUsers = 1 << 3,
@@ -13,7 +13,8 @@
         ViewFinancialReports = 1 << 7,
         ReceiveStock = 1 << 8,
 
-        ALL = PerformSale | PerformReturn | ManageUsers | DefineProduct | TransferStock
-            | ViewFinancialReports | ReceiveStock
+        ALL = PerformSale | PerformReturn | ManageUsers | DefineProduct | ManageBranches
+            | TransferStock | ViewFinancialReports | ReceiveStock
+
     }
 }
