@@ -43,6 +43,10 @@ namespace PharmacyManagementSystem.Domain.Inventory
             {
                 throw new InvalidOperationException("Can not add an expired batch");
             }
+            if (_batches.Any(b => b.BatchID.Equals(batch.BatchID, StringComparison.OrdinalIgnoreCase)))
+            {
+                throw new InvalidOperationException($"Batch '{batch.BatchID}' already exists for this item");
+            }
 
             _batches.Add(batch);
             if (Item.RequiresExpiryTracking)
