@@ -16,7 +16,7 @@
         }
         public bool HasPermission(Permissions permission)
         {
-            return RolePermissions.HasFlag(permission);
+            return permission != Permissions.None && RolePermissions.HasFlag(permission);
         }
     }
 }
