@@ -1,4 +1,4 @@
-﻿
+using System.Diagnostics.CodeAnalysis;﻿
 using System.Security.Cryptography;
 using System.Text;
 
@@ -18,7 +18,7 @@ namespace PharmacyManagementSystem.Domain.Security
                 throw new ArgumentException("User name can not be null or white space", nameof(name));
             }
 
-            Name = name;
+            Name = name.Trim();
             UpdateUserPassword(password);
             UpdateUserSalary(salary);
             UpdateUserRole(userRole);
@@ -55,7 +55,7 @@ namespace PharmacyManagementSystem.Domain.Security
         {
             if (newSalary <= 0)
             {
-                throw new ArgumentException("User salary must be greater than zero", nameof(newSalary));
+                throw new ArgumentOutOfRangeException(nameof(newSalary), "User salary must be greater than zero");
             }
             Salary = newSalary;
         }
