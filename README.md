@@ -83,11 +83,10 @@ PharmacyManagementSystem/
 ### Build & Run
 ```bash
 git clone https://github.com/MohammedZaitoonDev/Multi-Branch-Pharmacy-Management-System.git
-```[cite: 1]
 cd Multi-Branch-Pharmacy-Management-System
 dotnet build
 dotnet run --project PharmacyManagementSystem
-```
+
 
 ---
 
