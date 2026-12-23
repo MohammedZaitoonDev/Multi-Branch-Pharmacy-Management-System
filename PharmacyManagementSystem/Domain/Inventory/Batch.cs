@@ -23,14 +23,13 @@
                 throw new ArgumentOutOfRangeException(nameof(expiryDate), "Expiry Date must be in the future");
             }
 
-
-            BatchID = batchID;
+            BatchID = batchID.Trim();
             AddQuantity(quantity);
             CostPrice = costPrice;
             ExpiryDate = expiryDate;
         }
 
-        public void AddQuantity(int quantity)
+        internal void AddQuantity(int quantity)
         {
             if (quantity <= 0)
             {
@@ -38,7 +37,7 @@
             }
             Quantity += quantity;
         }
-        public void DeductQuantity(int quantity)
+        internal void DeductQuantity(int quantity)
         {
             if (quantity <= 0)
             {
